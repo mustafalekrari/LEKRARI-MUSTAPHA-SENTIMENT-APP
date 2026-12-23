@@ -3,8 +3,8 @@
 Auteur : Mustapha LEKRARI (dépôt individuel, base réalisée en binôme avec Yazid HABBACHI)
 
 > Mesures relevées le 23 décembre 2026 sur macOS, dans le conteneur `tp8-kfp` (KFP 2.18.3).
-> La sortie du T3 (pipeline du kit, avant l'ajout de `signaler_refus`) et le décompte de `pipeline.yaml`
-> viennent d'une vérification faite avec l'assistant IA Claude, qui a aussi aidé à écrire le code et ce rapport.
+> Seule la sortie du T3 (pipeline du kit, avant l'ajout de `signaler_refus`) vient d'une vérification faite
+> par l'assistant IA Claude, qui a aussi aidé à écrire le code et ce rapport.
 
 ## T1 : sortie du pipeline au seuil 0,80
 
